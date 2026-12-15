@@ -4,7 +4,7 @@ import os
 from pathlib import Path
 
 # The entry: the clock keeps its own ledger and comes to collect.
-ENTRY = "The oven says 5:00, your phone says 5:00, and I have seniority over both, so get up: it is 5:00."
+ENTRY = "This is my polite voice; my next voice is the one your neighbors know by name and have complained about twice."
 
 assert 1 <= len(ENTRY) <= 140, len(ENTRY)
 assert ENTRY.endswith(".")
